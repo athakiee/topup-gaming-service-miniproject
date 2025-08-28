@@ -1,0 +1,47 @@
+.container {
+    @apply w-full py-8 px-12 h-screen m-auto overflow-hidden overflow-y-auto;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.container::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+.main {
+    @apply my-10;
+}
+
+.title {
+    @apply text-xl;
+}
+
+.line {
+    @apply h-[1px] bg-white w-full mb-5;
+}
+
+.carousel {
+    @apply w-full max-w-[1200px] m-auto;
+}
+
+.ant-tabs-nav {
+    @apply text-white font-semibold;
+}
+
+.contents {
+    @apply w-full max-w-[1200px];
+}
+
+.tabs {
+    @apply w-full
+}
+
+.container-card {
+    @apply w-full h-full grid grid-cols-3 gap-4 sm:grid-cols-4 sm:gap-x-6 sm:gap-y-8 lg:grid-cols-5 xl:grid-cols-6;
+}
+
+.image {
+    @apply rounded-md cursor-pointer object-cover object-center w-full h-[300px];
+}

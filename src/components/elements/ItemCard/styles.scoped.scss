@@ -1,0 +1,13 @@
+.container-card {
+    @apply w-full h-full mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-3 lg:grid-cols-4;
+}
+
+.item-card {
+    @apply bg-slate-400 w-full max-w-[250px] p-3 rounded-lg cursor-pointer text-black flex flex-row justify-between;
+}
+
+.item-card.item-selected {
+    box-shadow: 0 0 20px 7px #60A5FA;
+    background-color: inset 0 0 2000px rgba(255, 255, 255, 1);
+    filter: blur(0.5px);
+}

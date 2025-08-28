@@ -1,0 +1,7 @@
+.container-card {
+    @apply w-full h-full grid grid-cols-3 gap-4 sm:grid-cols-4 sm:gap-x-6 sm:gap-y-8 lg:grid-cols-5 xl:grid-cols-6;
+}
+
+.image {
+    @apply rounded-md cursor-pointer object-cover object-center w-[200px] h-[300px];
+}

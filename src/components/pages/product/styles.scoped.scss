@@ -1,0 +1,81 @@
+.container {
+    @apply w-screen py-8 px-12 h-screen m-auto overflow-hidden overflow-y-auto;
+    overflow-y: scroll;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.container::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+.banner {
+    @apply w-full m-auto;
+}
+
+.image {
+    @apply m-auto w-full rounded-xl;
+}
+
+.content {
+    @apply flex flex-row my-5 gap-5;
+}
+
+.info {
+    @apply w-full max-w-[400px] rounded-xl p-8;
+    border: 0 solid #e5e7eb;
+    background: rgb(39, 39, 48);
+}
+
+.formWrapper {
+    @apply flex flex-col w-full gap-y-5;
+}
+
+.infoWrapper {
+    @apply flex flex-col w-full max-w-[400px] gap-y-5;
+}
+
+.account {
+    @apply w-full p-4 rounded-xl;
+    border: 0 solid #e5e7eb;
+    background: rgb(39, 39, 48);
+}
+
+.product_cover {
+    @apply mt-[-100px] w-[170px] h-[170px] rounded-lg mb-4;
+}
+
+.sub_section {
+    @apply flex flex-row gap-4 mb-5;
+}
+
+.title {
+    @apply font-semibold self-center text-xl;
+}
+
+.back-button {
+    @apply absolute flex flex-row p-3 gap-2 items-center;
+}
+
+.dual_input {
+    @apply w-full flex flex-row gap-3;
+}
+
+.order-btn {
+    @apply w-full p-2 rounded-lg font-bold;
+    background: #D18002;
+    color: #fff;
+    border: none;
+}
+
+// ant-design custom
+.ant-collapse-expand-icon {
+    @apply text-white;
+}
+.ant-select {
+    @apply w-full;
+}
+.ant-input-number {
+    @apply w-full;
+}
